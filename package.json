@@ -1,0 +1,57 @@
+{
+  "name": "worthdoing-capabilities",
+  "version": "0.1.0",
+  "description": "Official capability SDK by WorthDoing AI — portable, composable, production-grade agent actions for JavaScript/TypeScript",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "capabilities",
+    "agent",
+    "worthdoing",
+    "llm",
+    "openrouter",
+    "exa",
+    "tavily",
+    "firecrawl",
+    "openalex"
+  ],
+  "author": "WorthDoing AI <admin@worthdoing.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Worth-Doing/worthdoing-capabilities-js"
+  },
+  "homepage": "https://github.com/Worth-Doing/worthdoing-capabilities-js",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "eslint": "^9.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
