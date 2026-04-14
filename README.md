@@ -45,6 +45,56 @@ yarn add worthdoing-capabilities
 pnpm add worthdoing-capabilities
 ```
 
+---
+
+## Interactive CLI Explorer
+
+The package includes an interactive terminal explorer to browse all capabilities, methods, auth requirements, and code examples.
+
+### Launch the Explorer
+
+```bash
+# Interactive mode (navigate with arrow keys)
+npx worthdoing-capabilities
+
+# Or if installed globally
+worthdoing-capabilities
+wdcap
+```
+
+### CLI Commands
+
+```bash
+# Launch interactive capability explorer
+wdcap
+
+# List all capabilities in the terminal
+wdcap list
+
+# Show help
+wdcap help
+
+# Show version
+wdcap version
+```
+
+### Interactive Controls
+
+| Key | Action |
+|-----|--------|
+| `↑` / `↓` | Navigate between items |
+| `Enter` | Select / Expand details |
+| `b` | Back to previous view |
+| `q` | Quit |
+| `?` | Show help |
+
+The explorer shows:
+- **Provider view** — Browse all 8 providers with method counts
+- **Methods view** — See all methods for a provider with descriptions
+- **Detail view** — Full details including auth, env variables, and copy-paste code examples
+
+---
+
 ### Basic Usage
 
 ```typescript
