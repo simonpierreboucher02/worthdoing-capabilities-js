@@ -1,6 +1,6 @@
 {
   "name": "worthdoing-capabilities",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Official capability SDK by WorthDoing AI — portable, composable, production-grade agent actions for JavaScript/TypeScript",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -11,6 +11,9 @@
       "import": "./dist/index.mjs",
       "require": "./dist/index.js"
     }
+  },
+  "bin": {
+    "wdcap": "./dist/cli.js"
   },
   "files": [
     "dist",
